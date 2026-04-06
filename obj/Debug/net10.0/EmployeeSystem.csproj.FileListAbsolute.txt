@@ -1,0 +1,14 @@
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\bin\Debug\net10.0\EmployeeSystem.exe
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\bin\Debug\net10.0\EmployeeSystem.deps.json
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\bin\Debug\net10.0\EmployeeSystem.runtimeconfig.json
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\bin\Debug\net10.0\EmployeeSystem.dll
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\bin\Debug\net10.0\EmployeeSystem.pdb
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\obj\Debug\net10.0\EmployeeSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\obj\Debug\net10.0\EmployeeSystem.AssemblyInfoInputs.cache
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\obj\Debug\net10.0\EmployeeSystem.AssemblyInfo.cs
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\obj\Debug\net10.0\EmployeeSystem.csproj.CoreCompileInputs.cache
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\obj\Debug\net10.0\EmployeeSystem.dll
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\obj\Debug\net10.0\refint\EmployeeSystem.dll
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\obj\Debug\net10.0\EmployeeSystem.pdb
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\obj\Debug\net10.0\EmployeeSystem.genruntimeconfig.cache
+C:\Users\ACER\OneDrive\Desktop\Employee System\EmployeeSystem\obj\Debug\net10.0\ref\EmployeeSystem.dll
